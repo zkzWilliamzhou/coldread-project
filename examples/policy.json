@@ -1,0 +1,20 @@
+{
+  "profile": "coldread-self-scan",
+  "allow_paths": {
+    "CR006": [
+      "src/coldread/detectors/**",
+      "src/coldread/core/model.py",
+      "skills/vendor/**"
+    ],
+    "CR008": [
+      "skills/vendor/**"
+    ]
+  },
+  "severity_overrides": {
+    "CR014": "info"
+  },
+  "thresholds": {
+    "review": "medium",
+    "block": "high"
+  }
+}
