@@ -131,10 +131,6 @@ The source tree stays untouched. `quarantine.json` carries the replaced bytes so
 - It does not know which file an agent vendor will load first. Loader precedence is versioned data, not a claim of fact.
 - **A clean run is not a safety guarantee.** It means the configured rules produced no findings for the scanned units under this policy version. The tool never emits a `safe` verdict or a 0–100 trust score.
 
-## About the 105k-star target
-
-The plan for this project set a target of 105k GitHub stars. That is a product-shape goal, not a result. Repositories above 100k stars share low install friction and repeat utility: one command, no account, output other tools can call. coldread copies that shape. No program can be engineered to a star count, and this README claims none. The same honesty applies to novelty: I cannot prove no similar tool exists anywhere. [The design doc](PLAN.md) names the nearest neighbours, the seams each leaves, and the four strongest reasons this project could be dismissed as redundant.
-
 ## Verification
 
 ```bash
